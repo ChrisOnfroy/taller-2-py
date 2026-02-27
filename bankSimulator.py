@@ -39,7 +39,13 @@ try:
             else :
                 print("|   Fondos insuficientes!           |")
                 print("------------------------------------")
-
+    if operacion == 3:
+        while depositar <= 0:
+            depositar = int(input("""  Escriba el monto a Depositar:   
+                """))
+            print("------------------------------------")
+            DepositarOperacion(depositar, saldo)
+            print("------------------------------------")
  
 except :
     print("Opcion Invalida")
