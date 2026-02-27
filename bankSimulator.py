@@ -28,6 +28,18 @@ try:
         print("------------------------------------")
         print (saldo)
         print("------------------------------------")
+    if (operacion == 2): 
+        while retirar <= 0:
+            retirar = int(input("""| Escriba el monto a retirar:       |
+                """))
+            if(retirar <=  saldo):
+                print("| Su retiro ha sido exitoso!        |")
+                print("| Saldo del cajero:                 |")
+                RetirarOperacion(saldo, retirar)
+            else :
+                print("|   Fondos insuficientes!           |")
+                print("------------------------------------")
+
  
 except :
     print("Opcion Invalida")
